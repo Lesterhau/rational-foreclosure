@@ -1,11 +1,11 @@
 == FRED national series
-   FRED national series: ok in 10s
+   FRED national series: ok in 136s
 == FHFA state index
    states: 51 latest (2026, 3)
-   FHFA state index: ok in 0s
+   FHFA state index: ok in 1s
 == FHFA county index
    counties: 2795
-   FHFA county index: ok in 6s
+   FHFA county index: ok in 5s
 == BLS QCEW wages
   HTTP 404 https://data.bls.gov/cew/data/api/2026/3/industry/10.csv
    latest quarter (2026, 2)
@@ -14,13 +14,13 @@
    10y back: 4426
   HTTP 404 https://data.bls.gov/cew/data/api/1990/a/industry/10.csv
    annual 2025 4451 1990 4343
-   BLS QCEW wages: ok in 9s
+   BLS QCEW wages: ok in 15s
 == Zillow home values
    states 51 counties 3107 cities 24166 date 2026-10-31
-   Zillow home values: ok in 7s
+   Zillow home values: ok in 4s
 == Zillow starter homes
    starter homes: states 51 counties 3065 cities 22924
-   Zillow starter homes: ok in 11s
+   Zillow starter homes: ok in 9s
 == Census ACS
    US education check (B06009): {'B06009_001E': '238379028', 'B06009_005E': '53224312', 'B06009_006E': '35816011'} BA+ share 0.3735
    Census ACS: FAILED KeyError("None of ['GEO_ID'] are in the columns")
@@ -41,5 +41,5 @@ Traceback (most recent call last):
     raise KeyError(f"None of {missing} are in the columns")
 KeyError: "None of ['GEO_ID'] are in the columns"
 
-wrote core (51 states), 3144 counties, 666 places in 47s
+wrote core (51 states), 3144 counties, 666 places in 175s
 status {"FRED national series": "ok", "FHFA state index": "ok", "FHFA county index": "ok", "BLS QCEW wages": "ok", "Zillow home values": "ok", "Zillow starter homes": "ok", "Census ACS": "failed: KeyError(\"None of ['GEO_ID'] are in the columns\")"}
